@@ -24,3 +24,6 @@ Method: Used `selfdestruct` to force send ETH to the contract.
 
 ### 12. Privacy (2 pts)
 Method: Read secret key from storage slot 5 using `getStorageAt`.
+
+### Proof of Completion (Total 14 Points)
+![NUU-Ethernaut-14Points](./Ethernaut-Solutions-NUU-14.png)
